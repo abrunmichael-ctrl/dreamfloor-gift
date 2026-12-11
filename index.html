@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream Floor free gift</title>
+<style>
+/* VOICE: friendly thank-you card, plain and quick on a phone
+   IDEA: the insert card in a box of flooring
+   PICTURE: the gift product photo, large, with a FREE badge
+   COLOUR and TYPE: walnut header, white cards, green accent; system font
+   LAYOUT: one narrow column, sticky bottom button */
+:root{color-scheme:light dark;--bg:light-dark(#f7f3ee,#17120d);--card:light-dark(#fff,#221a13);--ink:light-dark(#2a1d12,#f3e9dc);--mute:light-dark(#76624f,#bba68f);--line:light-dark(#eadccb,#3a2d21);--walnut:#4a2f1b;--oak:#c8955c;--acc:#1f8a4c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:96px}
+.w{max-width:520px;margin:0 auto}
+header{background:var(--walnut);color:#fbf1e3;padding:16px 16px 18px}
+header b{font-size:13px;color:#e7c79c;letter-spacing:.02em}
+h1{font-size:26px;line-height:1.15;margin:4px 0 0;color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:12px;overflow:hidden}
+.pic{position:relative;background:#fff}
+.pic img{display:block;width:100%;height:auto}
+.badge{position:absolute;left:12px;top:12px;background:var(--acc);color:#fff;font-weight:800;font-size:15px;border-radius:8px;padding:4px 10px}
+.tx{padding:14px}
+h2{font-size:21px;line-height:1.2;margin:0 0 6px}
+.tx p{margin:0 0 6px}
+.price{font-size:15px;margin:0 0 8px}.price s{color:var(--mute)}.price b{color:var(--acc);font-size:20px;margin-left:6px}
+.es{color:var(--mute);font-size:15px;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:14px;font-weight:600;color:var(--acc);min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" ▾"}details[open] summary::after{content:" ▴"}
+.gal img{display:block;width:100%;height:auto;border-top:1px solid var(--line)}
+.sub{margin:4px 0 10px;color:var(--mute);font-size:14px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 14px 10px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 14px;font:inherit;font-size:15px;min-height:40px}
+.chips button[aria-pressed=true]{background:var(--walnut);color:#fff;border-color:var(--walnut)}
+.list{height:46vh;min-height:280px;overflow-y:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overscroll-behavior:contain}
+.op{display:flex;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);padding:13px 14px;font:inherit;font-size:15px;line-height:1.45}
+.op i{flex:none;width:22px;height:22px;border-radius:6px;border:2px solid var(--oak);font-style:normal;font-size:14px;line-height:18px;text-align:center;color:#fff;margin-top:1px}
+.op[aria-pressed=true]{background:light-dark(#f2f8f4,#1c2a21)}
+.op[aria-pressed=true] i{background:var(--acc);border-color:var(--acc)}
+.box{padding:12px 14px}
+.box label{display:flex;justify-content:space-between;font-weight:600;font-size:14px;color:var(--mute)}
+.box label button{border:0;background:none;color:var(--oak);font:inherit;font-size:14px;padding:0}
+textarea{width:100%;min-height:120px;margin-top:6px;border:2px solid var(--oak);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:10px;resize:vertical}
+button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--oak);outline-offset:2px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.go{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:var(--acc);color:#fff;font-weight:800;font-size:17px;text-decoration:none;text-align:center;padding:0 12px}
+.go[aria-disabled=true]{background:#b9ab9b;pointer-events:none}
+.tip{font-size:13px;color:var(--mute);text-align:center;margin-top:6px}
+.toast{position:fixed;left:12px;right:12px;bottom:110px;max-width:496px;margin:0 auto;background:#14100b;color:#fff;border-radius:12px;padding:12px 14px;font-size:15px;display:none}
+.toast.on{display:block}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <b>DREAM FLOOR</b>
+  <h1>Thank you for choosing our floor!</h1>
+</div></header>
+
+<div class="w">
+  <div class="card">
+    <div class="tx">
+      <p class="price" style="margin-bottom:10px"><span class="badge" style="position:static;display:inline-block">FREE · GRATIS</span></p>
+      <h2>Free Bluetooth earbuds</h2>
+      <p class="price">Value <s>$29.90</s><b>FREE</b></p>
+      <p>Our thank-you gift. Please share your shopping experience to help other customers decide. Good or bad, your honest feedback matters, and the gift is yours either way.</p>
+      <p class="es"><b>Audífonos Bluetooth gratis.</b> Comparta su experiencia de compra para ayudar a otros clientes. Buena o mala, su opinión honesta cuenta, y el regalo es suyo de todos modos.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="tx" style="padding-bottom:4px">
+      <h2>Share your experience</h2>
+      <p class="sub">Tap the lines that are true for you, or write your own. · Toque las frases que sean ciertas para usted.</p>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="list" id="list"></div>
+    <div class="box">
+      <label for="txt">Your review <button type="button" id="clr">Clear</button></label>
+      <textarea id="txt" placeholder="Tap lines above, or type your own."></textarea>
+    </div>
+  </div>
+</div>
+
+<div class="bar"><div class="w">
+  <a class="go" id="go" href="#" target="_blank" rel="noopener" aria-disabled="true">Copy &amp; open Google review</a>
+  <div class="tip" id="tip">Pick or write your review first</div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const NEXT_URL = "https://www.google.com/maps/place/Dream+Floor/@34.0000371,-117.9393287,17z/data=!4m8!3m7!1s0x80c2d5874d6d3da9:0x3e5d113c2816dd46!8m2!3d34.0000327!4d-117.9367538!9m1!1b1!16s%2Fg%2F11z0wk3_xs?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D";
+const OPTS = [
+["English","We redid most of the floors in our house. Other stores did not have the look we wanted, but here we found it, in the quality we wanted, with plenty of samples to compare."],
+["English","Lovely choices at good prices. The staff know what to consider and helped us stay on our construction schedule."],
+["English","Better selection than the big box stores we visited, better looking planks, and very competitive prices."],
+["English","Our rep was professional, on time and responsive, and walked us through every option before we decided."],
+["English","After shopping several vendors, this was the best fit for our project. They gave us time to think and a very competitive quote."],
+["English","We have big dogs, so durability was at the top of our list. They explained clearly which floors would hold up, and let us take samples home."],
+["English","Wide selection, and the staff were knowledgeable about styles and colors for the amount of traffic our home gets. I never felt rushed."],
+["English","Smooth, professional and stress-free from start to finish. Straightforward advice and great pricing."],
+["English","We had a very short time to get new floors in before move-in. They found a quality floor that was in stock and made the deadline."],
+["English","Second time buying here and just as good as the first. Same friendly service and great products."],
+["English","The selection was extensive, the price was reasonable for the quality, and installation was much faster than another quote."],
+["English","Our new vinyl kitchen floor came out beautiful. The install was meticulous and professional."],
+["English","Great service and many choices across price ranges. Getting samples first made all the difference."],
+["English","Large showroom, lots of samples, and no high-pressure sales pitch. Measuring and ordering were easy."],
+["English","I wanted a well-priced, waterproof plank with attached underlayment and the right texture. After several stores, this is where I found it."],
+["English","Competitive price, great availability, and the job finished ahead of schedule. We love how our home looks now."],
+["English","Warm welcome, good questions, then space to look around with no pressure to buy."],
+["English","After a bad experience elsewhere, we were impressed right away. Quick help with pricing and delivery options."],
+["English","Big box stores left us confused about vinyl plank. They took the time to explain the options for our condo."],
+["English","As a rental property owner I need suppliers who are reliable and stick to schedule and budget. They deliver every time."],
+["English","Great selection of luxury vinyl plank colors and a great price. The floor and stairs came out better than expected."],
+["English","Best selection and price after visiting several flooring warehouses, and they had the thickness with pad that I needed in stock."],
+["English","Competitive prices, a large selection, and an installer who truly cared about doing it right."],
+["English","Very solid flooring company. They can tell you exactly how much material you need and what it will cost."],
+["English","Exceptional service, product and installation. No upselling, and they respected that I knew what I wanted."],
+["English","The floors look beautiful and we get compliments all the time. The whole process was smooth."],
+["English","First-class experience. Clear communication, on-time delivery and a real commitment to quality."],
+["English","Quality products, competitive pricing and great customer service. Direct, transparent and fair."],
+["English","I got several quotes. Their price was the best and the product quality was better too. They worked around my schedule."],
+["English","We are perfectionists and did a lot of research. They showed up on time, prepared, and listened to exactly what we wanted."],
+["Español","Responden muy rápido y atienden cualquier duda. Excelentes precios y excelente calidad. Volvería a comprar aquí sin pensarlo."],
+["Español","Superaron mis expectativas en calidad, precio y servicio. Nos ayudaron a elegir el piso que necesitábamos."],
+["Español","Mi cliente buscaba un piso barato y de buena calidad. Aquí me sacaron de un apuro y mi cliente quedó contento."],
+["Español","El mejor piso de la zona. ¡Excelente calidad y precio, y fácil de instalar!"],
+["Español","Me encantó mi piso, muy bonito y de buena calidad. El equipo es muy profesional y busca los mejores precios para ti."],
+["Español","La medición fue gratis, el presupuesto sin cargos ocultos y cumplieron en el tiempo acordado."],
+["Español","Los mejores pisos que hemos comprado. Muy eficientes en la entrega y excelente atención al cliente."],
+["Español","Excelente profesionalismo y mucha variedad. Si preguntas por descuentos, te ayudan con las ofertas disponibles."],
+["Español","Tienen todo lo que necesito como instalador de pisos, y la atención es muy buena."],
+["Español","Excelentes en calidad, puntualidad, servicio al cliente y precio. Fue la mejor decisión."],
+["Español","Muy buena calidad y excelente precio. Lo recomiendo, quedé muy contento con todo."],
+["Español","Muy buenos precios y calidad. Recomendado, muy buen servicio al cliente."],
+["Español","Muy buena atención y los mejores precios y calidad."],
+["Español","Nos dieron un excelente servicio y ayuda en todo lo que necesitábamos. El mejor precio que encontramos."],
+["Español","Ubicación conveniente, servicio amable y precios razonables. Todo es muy fácil de comprar."],
+["Español","Excelente atención. Buen precio y calidad."],
+["Español","Buen precio, buena calidad y buena atención."],
+["Español","Excelente servicio, variedad y precio."],
+["Español","Primera vez que encuentro una compañía tan responsable. Muy profesionales y una instalación muy bonita."],
+["Español","Me encantaron sus pisos de vinil, son de excelente calidad y tienen muy buena garantía."],
+["中文","产品价格便宜，质量好，售后服务也很好。"],
+["中文","价格很实惠，推荐的安装师傅很专业，人也很好，装得好还不贵！下次还会再来。"],
+["中文","价格比别家便宜很多，质量还好！用了一段时间有点问题，也有保修。极力推荐！"],
+["中文","地板质量不错，款式也挺多的。店员服务很好，价格合适。整体满意，以后有需要还会再来。"],
+["中文","货很齐全，价格实惠，非常适合装修师傅。遇到问题她们也会认真帮我解决，推荐！"],
+["中文","在这里买了地板和踢脚线，价格很优惠，服务也很好，颜色选择特别多，还能送货，很满意。"],
+["中文","一直在他们家买，产品质量很好，价格实惠，服务更是棒极了！强烈推荐！"],
+["中文","每次来工人都帮忙把货搬上车，认真负责，服务热情，价格也优惠，会常来。"],
+["中文","价格合理，质量很好，销售和售后服务都非常好，值得推荐。"],
+["中文","老板服务好，问题都一一解答，讲得很清楚。价格公道，质量有保证，值得信赖。"],
+["한국어","질문에 항상 빠르고 전문적으로 답변해 주었습니다. 고객 서비스가 훌륭했고 리모델링 내내 많은 조언을 받았습니다. 강력 추천합니다."],
+["한국어","합리적인 가격에 훌륭한 고객 서비스까지 정말 최고입니다. 멀어도 다시 방문하고 싶을 정도입니다."],
+["한국어","방수 바닥재 정말 만족스러워요. 품질 대비 가격이 훌륭하고 색상 선택지도 다양해요. 서비스도 최고였어요!"],
+["한국어","바닥재에 대해 아무것도 몰랐는데 직원분들이 차이점을 친절하게 설명해 주셔서 저희 집에 딱 맞는 바닥재를 골랐습니다. 지금까지 아주 만족합니다!"],
+["한국어","좋은 가격에 훌륭한 결과물을 받았습니다. 정말 탁월한 서비스였습니다. 강력 추천합니다."],
+["日本語","防水フローリングを探していて、ここで理想の床に出会えました。品質も価格も大満足です。"],
+["日本語","スタッフの方が種類の違いを丁寧に説明してくれて、我が家にぴったりの床を選べました。"],
+["日本語","在庫が豊富で、すぐに受け取れたので工事のスケジュール通りに進みました。"],
+["日本語","木目がとても自然で、来客から本物の木と間違えられます。"],
+["日本語","価格が手頃で品質も良く、サービスも親切でした。友人にも勧めたいです。"]
+];
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const txt = $("#txt"), go = $("#go");
+const LABEL = {English:"English", "Español":"Español", "中文":"中文", "한국어":"한국어", "日本語":"日本語"};
+const cats = [...new Set(OPTS.map(o => o[0]))];
+let cat = cats[0]; const picked = new Set();
+go.href = NEXT_URL;
+function drawChips(){ $("#chips").innerHTML = cats.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join(""); }
+function drawList(){
+  $("#list").innerHTML = OPTS.map((o,i) => o[0]!==cat ? "" :
+    `<button type="button" class="op" data-i="${i}" aria-pressed="${picked.has(i)}"><i>${picked.has(i)?"✓":""}</i><span>${esc(o[1])}</span></button>`).join("");
+}
+function rebuild(){
+  let t = txt.value;
+  OPTS.forEach((o,i) => { if(!picked.has(i) && t.includes(o[1])) t = t.replace(o[1], "").replace(/ {2,}/g, " "); });
+  picked.forEach(i => { const l = OPTS[i][1]; if(!t.includes(l)) t = (t.trim() ? t.trim() + " " : "") + l; });
+  txt.value = t.trim(); update();
+}
+function update(){
+  const ok = txt.value.trim().length > 0;
+  go.setAttribute("aria-disabled", String(!ok));
+  $("#tip").textContent = ok ? "Your text is copied, then just paste it on Google" : "Pick or write your review first";
+}
+$("#chips").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; cat = b.dataset.c; drawChips(); drawList(); $("#list").scrollTop = 0; });
+$("#list").addEventListener("click", e => { const b = e.target.closest(".op"); if(!b) return; const i = +b.dataset.i; picked.has(i) ? picked.delete(i) : picked.add(i); drawList(); rebuild(); });
+$("#clr").addEventListener("click", () => { picked.clear(); txt.value = ""; drawList(); update(); });
+txt.addEventListener("input", update);
+function toast(m){ const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 6000); }
+go.addEventListener("click", e => {
+  if(go.getAttribute("aria-disabled") === "true"){ e.preventDefault(); return; }
+  const v = txt.value.trim();
+  try{
+    navigator.clipboard.writeText(v).then(
+      () => toast("Copied! On Google, tap the review box, hold and Paste. Add your photos there too."),
+      () => { txt.select(); toast("Please copy your text from the box, then paste it on Google."); });
+  }catch(err){ txt.select(); toast("Please copy your text from the box, then paste it on Google."); }
+});
+drawChips(); drawList(); update();
+}
+</script>
+</body>
+</html>
